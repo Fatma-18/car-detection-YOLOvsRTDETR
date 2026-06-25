@@ -1,0 +1,20 @@
+{
+  "rtdetr-x": {
+    "model": "rtdetr-x.pt",
+    "mean_latency_ms": 799.5448851593148,
+    "p50_latency_ms": 796.1283891733425,
+    "p95_latency_ms": 871.5912854260143,
+    "fps": 1.2507115217186877,
+    "mean_cars": 19.44,
+    "total_detections": 1944
+  },
+  "yolo11x": {
+    "model": "yolo11x.pt",
+    "mean_latency_ms": 410.31015635856124,
+    "p50_latency_ms": 408.17743733835715,
+    "p95_latency_ms": 425.42373740288895,
+    "fps": 2.4371807144011357,
+    "mean_cars": 14.3,
+    "total_detections": 1430
+  }
+}

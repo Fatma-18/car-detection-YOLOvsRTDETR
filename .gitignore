@@ -1,5 +1,25 @@
+# Python
 venv/
+__pycache__/
+*.pyc
+*.pyo
+.eggs/
+*.egg-info/
+
+# Model weights (large binary files)
 *.pt
+*.pth
+*.onnx
+
+# Video files
 *.mp4
+*.avi
+*.mov
+
+# macOS
 .DS_Store
-benchmark_out/
+__MACOSX/
+
+# Benchmark outputs (images/charts excluded; JSON results are tracked)
+benchmark_out/*.jpg
+benchmark_out/*.png
